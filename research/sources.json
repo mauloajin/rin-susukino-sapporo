@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "Rin",
+    "weeklyHours": {
+      "日曜日の営業時間": "17:00-23:00",
+      "月曜日の営業時間": "",
+      "火曜日の営業時間": "17:00-23:00",
+      "水曜日の営業時間": "17:00-23:00",
+      "木曜日の営業時間": "17:00-23:00",
+      "金曜日の営業時間": "17:00-23:00",
+      "土曜日の営業時間": "17:00-23:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=17642464514429040226"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=17642464514429040226",
+    "https://www.hotpepper.jp/strJ003828416/",
+    "https://www.poroco.co.jp/shop/20127/"
+  ],
+  "photoSource": {
+    "folder": "1WV6LCr08rYJ8BoUWZvRe2AqbDqdF6QGm",
+    "hero": {
+      "driveId": "1r-NMbyxh49rr3T0q4HAGg5iHYK6QRLn1",
+      "title": "IMG_1071.JPG",
+      "width": 1200,
+      "height": 800
+    },
+    "detail": {
+      "driveId": "10ztOnFK2WdQQmiA03ZOrUvQ2sxOYBnlk",
+      "title": "IMG_1070.JPG",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "omissions": [
+    "電話は公開媒体2件を照合、Google確認で確定要。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "Instagramプロフィールの直接取得はwebアクセス制限。店舗のオーナー投稿にあるURLとの一致は確認済み。"
+  ]
+}
